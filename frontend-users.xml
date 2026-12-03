@@ -10,6 +10,7 @@
 
                     <settings control="\QUI\ERP\Order\FrontendUsers\Controls\UserOrders"
                               name="erp-orders"
+                              accountshortcut="default"
                               icon="fa fa-shopping-basket"
                               showinprofilbar="1"
                               priority="1"
@@ -27,6 +28,7 @@
 
                     <settings control="\QUI\ERP\Order\FrontendUsers\Controls\UserOpenedOrders"
                               name="erp-opened-orders"
+                              accountshortcut="optional"
                               icon="fa fa-shopping-basket"
                               showinprofilbar="1"
                               priority="2"
